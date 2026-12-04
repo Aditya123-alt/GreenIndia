@@ -36,7 +36,7 @@ export interface TreeSpecies {
   ecologicalNote: string;
 }
 
-export const IMAGES = const BASE = import.meta.env.BASE_URL || '/';
+const BASE = import.meta.env.BASE_URL || '/';
 
 export const IMAGES = {
   communityPark: `${BASE}src/assets/images/community_park_planting_1796372798854.jpg`,
@@ -47,6 +47,7 @@ export const IMAGES = {
   spadesDigging: `${BASE}src/assets/images/volunteers_spades_digging_1796372799854.jpg`,
   shorelineBeach: `${BASE}assets/aistudio/images__11__238080ed.jpg`,
 };
+
 export const NATIVE_TREES: TreeSpecies[] = [
   {
     id: 'banyan',
