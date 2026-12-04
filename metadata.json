@@ -1,0 +1,6 @@
+{
+  "name": "GreenIndia",
+  "description": "Community-led environmental action: urban native tree plantations, beach clean-ups, eco-schools, and our Sapling assistant.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
