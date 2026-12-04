@@ -36,16 +36,17 @@ export interface TreeSpecies {
   ecologicalNote: string;
 }
 
-export const IMAGES = {
-  communityPark: '/src/assets/images/community_park_planting_1796372798854.jpg',
-  schoolEco: '/src/assets/images/school_eco_planting_1796372799512.jpg',
-  whiteShirts: '/src/assets/images/volunteers_white_shirts_1796372798393.jpg',
-  fieldMass: '/src/assets/images/field_mass_plantation_1796372798652.jpg',
-  womenCare: '/src/assets/images/women_caring_tree_1796372799126.jpg',
-  spadesDigging: '/src/assets/images/volunteers_spades_digging_1796372799854.jpg',
-  shorelineBeach: '/assets/aistudio/images__11__238080ed.jpg',
-};
+export const IMAGES = const BASE = import.meta.env.BASE_URL || '/';
 
+export const IMAGES = {
+  communityPark: `${BASE}src/assets/images/community_park_planting_1796372798854.jpg`,
+  schoolEco: `${BASE}src/assets/images/school_eco_planting_1796372799512.jpg`,
+  whiteShirts: `${BASE}src/assets/images/volunteers_white_shirts_1796372798393.jpg`,
+  fieldMass: `${BASE}src/assets/images/field_mass_plantation_1796372798652.jpg`,
+  womenCare: `${BASE}src/assets/images/women_caring_tree_1796372799126.jpg`,
+  spadesDigging: `${BASE}src/assets/images/volunteers_spades_digging_1796372799854.jpg`,
+  shorelineBeach: `${BASE}assets/aistudio/images__11__238080ed.jpg`,
+};
 export const NATIVE_TREES: TreeSpecies[] = [
   {
     id: 'banyan',
